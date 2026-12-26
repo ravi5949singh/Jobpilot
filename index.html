@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>JobPilot · Outreach</title><link rel="stylesheet" href="style.css">
+<body><header><div class="bar"><strong><i data-i="plane"></i>JobPilot</strong><nav><button class="current" id="home">Outreach</button><button id="history">Sent history</button></nav><button id="settings"><i data-i="gear"></i>Settings</button></div></header>
+<main><div class="line"><h1 id="title">Outreach</h1><span id="status"></span></div>
+<section class="hero"><svg viewBox="0 0 500 200" aria-hidden="true"><defs><linearGradient id="a" x2="1" y2="1"><stop stop-color="#9884ff"/><stop offset="1" stop-color="#5238dc"/></linearGradient></defs>
+<g stroke="#fff" stroke-width="1" fill="none" opacity=".65"><circle cx="348" cy="110" r="169"/><circle cx="348" cy="110" r="128"/><circle cx="348" cy="110" r="90"/></g>
+<path d="M0 174C124 210 228 82 157 85S165 219 320 102" fill="none" stroke="#846af1" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M218 75L440 22 326 109Z" fill="white"/><path d="M304 97L440 22 312 154Z" fill="#9380f9"/><path d="M312 154L341 115 440 22Z" fill="#3924af"/><path d="M325 107L440 22 385 166Z" fill="url(#a)"/>
+<path fill="#8063ee" d="M180 20l3 10 10 3-10 3-3 10-3-10-10-3 10-3zm268 99 4 12 12 4-12 4-4 12-4-12-12-4 12-4z"/></svg>
+<h2 id="headline"></h2><p id="intro"></p><button class="primary" id="start"></button></section>
+<div class="cards"><button id="resume"><i data-i="file"></i><div>Resume<small id="file"></small></div><b>›</b></button><button id="gmail"><i class="google">M</i><div>Gmail<small id="account"></small></div><b>›</b></button><button id="daily"><i data-i="clock"></i><div>Attempts today<small id="today"></small></div><b>›</b></button></div>
+<div id="schedule" hidden></div><div id="notice" role="status"></div>
+<section class="panel"><div class="toolbar"><h2 id="queue"></h2><div id="actions"><button id="discover">Find contacts</button><button id="csv"><i data-i="upload"></i>Import CSV</button> <button class="primary" id="add">＋ Add contact</button></div></div><div id="list"></div></section>
+<footer>JobPilot runs on this PC. Keep the app window running during outreach.</footer></main>
+<dialog><form id="form"><div class="line"><h2 id="modal"></h2><button type="button" id="close" aria-label="Close">×</button></div><div id="fields"></div><p id="err" role="alert"></p><button class="primary" id="submit">Save</button></form></dialog><script src="app.js"></script></body></html>

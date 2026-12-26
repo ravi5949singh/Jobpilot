@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:apps="http://schemas.google.com/apps/2006">
+  <title>Mail Filters</title>
+  <id>tag:mail.google.com,2008:filters:20261225</id>
+  <updated>2026-12-25T10:50:00Z</updated>
+  <entry>
+    <category term="filter"/>
+    <title>Mail Filter</title>
+    <id>tag:mail.google.com,2008:filter:20261225</id>
+    <updated>2026-12-25T10:50:00Z</updated>
+    <content/>
+    <apps:property name="from" value="mailer-daemon@googlemail.com"/>
+    <apps:property name="subject" value="&quot;Delivery Status Notification (Failure)&quot;"/>
+    <apps:property name="shouldArchive" value="true"/>
+  </entry>
+</feed>

@@ -1,0 +1,23 @@
+# Only publish reviewed program files. Keep local job searches private.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/app.js
+!/style.css
+!/index.html
+!/contacts.example.csv
+!/career-sources.json
+!/Gmail-Archive-Bounces.xml
+!/app.py
+!/archive_bounces_once.py
+!/bounces.py
+!/career_run.py
+!/daily.py
+!/discovery.py
+!/follow.py
+!/local_mail.py
+!/outreach.py
+!/reddit_access.py
+!/screening.py
+!/test_*.py
